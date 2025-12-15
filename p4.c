@@ -13,7 +13,6 @@ int minMax(int a, int b, int c, int *min, int *max) {
     if (c > *max) *max = c;
 }
 
-
 int main() {
     int a, b, c, min, max;
 

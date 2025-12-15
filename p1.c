@@ -17,7 +17,7 @@ int main() {
     printf("\nInsira um numero: ");
     scanf("%d", &n);
 
-    printf("\nO numero %d tem %d como a soma dos digitos\n", n, somaDigitos(n));
+    printf("\nO numero %d tem %d como a soma dos seus digitos.\n", n, somaDigitos(n));
 
     return 0;
 }

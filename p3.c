@@ -14,6 +14,7 @@ int somaDiv(int n, int d) {
     return somaDiv(n, d - 1);
 }
 
+// Verificando se um número é perfeito
 int ehPerfeito(int n) {
     return somaDiv(n, n / 2) == n;
 }
